@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thampy Medicals | Pharmacy near Medical College, Trivandrum</title>
+<meta name="description" content="Trusted medical store at Chalakkuzhi near Medical College, Thiruvananthapuram, serving the community since 1993. Open daily 8 AM to 10 PM. Call to order, collect at the shop or get home delivery within 5 km.">
+<meta name="theme-color" content="#0b3c49">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thampy Medicals | Pharmacy near Medical College, Trivandrum">
+<meta property="og:description" content="Serving Chalakkuzhi since 1993. Open daily 8 AM to 10 PM. Call +91 97461 04494 to order, collect at the shop, or get delivery within 5 km.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230b3c49'/%3E%3Cpath d='M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5z' fill='%23f4b740'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;700&family=Anek+Malayalam:wght@400;600;700&family=Anek+Devanagari:wght@400;600;700&family=Anek+Tamil:wght@400;600;700&family=Noto+Sans+Thaana:wght@400;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Pharmacy","name":"Thampy Medicals","telephone":"+919746104494","foundingDate":"1993","address":{"@type":"PostalAddress","streetAddress":"Chalakkuzhi, near Medical College","addressLocality":"Thiruvananthapuram","addressRegion":"Kerala","postalCode":"695011","addressCountry":"IN"},"openingHours":"Mo-Su 08:00-22:00"}
+</script>
+<style>
+:root {
+  --neu-base: #E8E8E8;
+  --neu-blue: #C8E0F4;
+  --neu-pink: #F5E0E8;
+  --neu-light: #FFFFFF;
+  --neu-dark: #D0D0D0;
+  --neu-accent: #7B68EE;
+  --neu-heading: #3F3F46;
+  --neu-text: #52525B;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--neu-base);
+  color: var(--neu-text);
+  font-family: system-ui, -apple-system, 'Anek Latin', 'Anek Malayalam', 'Anek Devanagari', 'Anek Tamil', 'Noto Sans Thaana', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  color: var(--neu-heading);
+  font-weight: 600;
+}
+
+p { margin: 0; }
+
+a { color: var(--neu-heading); }
+a:hover { color: var(--neu-accent); }
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--neu-accent);
+  outline-offset: 4px;
+}
+
+.page {
+  min-height: 100vh;
+  background: var(--neu-base);
+  color: var(--neu-text);
+  line-height: 1.5;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.wrap {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 16px 24px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.full, .wide { grid-column: 1 / -1; }
+
+/* Header */
+.header {
+  padding: 18px 0 4px;
+  display: grid;
+  gap: 12px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 1.5rem;
+  background: var(--neu-base);
+  box-shadow: -10px -10px 30px var(--neu-light), 10px 10px 30px var(--neu-dark);
+}
+
+/* Pastel tint chips — small raised icons/badges only */
+.logo-mark,
+.chip,
+.icon-well {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  background: var(--neu-blue);
+  color: var(--neu-heading);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+  flex: none;
+}
+
+/* Alternate pastel blue and pink across small icon chips */
+.mint .icon-well,
+.need:nth-of-type(even) .icon-well {
+  background: var(--neu-pink);
+}
+
+.brand-name {
+  font-size: 19px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--neu-heading);
+}
+
+select#lang {
+  margin-inline-start: auto;
+  flex: none;
+  min-width: 3.5rem;
+  min-height: 3rem;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--neu-base);
+  color: var(--neu-heading);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: -5px -5px 15px var(--neu-light), 5px 5px 15px var(--neu-dark);
+  cursor: pointer;
+  transition: box-shadow 150ms ease;
+}
+
+select#lang:active {
+  box-shadow: inset -5px -5px 15px var(--neu-light), inset 5px 5px 15px var(--neu-dark);
+}
+
+/* Raised monochromatic surfaces */
+.card,
+.tile {
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: var(--neu-base);
+  color: var(--neu-text);
+  box-shadow: -10px -10px 30px var(--neu-light), 10px 10px 30px var(--neu-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inset {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--neu-base);
+  box-shadow: inset -5px -5px 15px var(--neu-light), inset 5px 5px 15px var(--neu-dark);
+}
+
+.tile h2 {
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--neu-heading);
+}
+
+.tile p {
+  font-size: 14px;
+  color: var(--neu-text);
+}
+
+/* Keep large surfaces monochromatic — override legacy mint/sky/leaf tints */
+.mint, .sky, .leaf {
+  background: var(--neu-base);
+  color: var(--neu-text);
+}
+
+.leaf h2 {
+  font-size: 28px;
+  color: var(--neu-heading);
+}
+
+.hero {
+  padding: 2.25rem 1.75rem;
+  gap: 16px;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--neu-heading);
+}
+
+.hero-price {
+  font-size: 15px;
+  color: var(--neu-text);
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Small pastel tinted status & heritage badges */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: var(--neu-blue);
+  color: var(--neu-heading);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+}
+
+.status-pill::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--neu-accent);
+  flex: none;
+}
+
+.status-pill.is-closed {
+  background: var(--neu-pink);
+}
+
+.status-pill.is-closed::before {
+  background: var(--neu-text);
+}
+
+.heritage-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: var(--neu-pink);
+  color: var(--neu-heading);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+}
+
+/* Buttons — soft extruded pills with 150ms inset press */
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.button,
+.btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-width: 3.5rem;
+  min-height: 3.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--neu-base);
+  color: var(--neu-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.25;
+  text-decoration: none;
+  box-shadow: -5px -5px 15px var(--neu-light), 5px 5px 15px var(--neu-dark);
+  transition: box-shadow 150ms ease;
+}
+
+.btn small {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--neu-text);
+  margin-top: 2px;
+}
+
+.btn small:empty { display: none; }
+
+/* Main action larger so it stands out in the monochrome UI */
+.button--primary,
+.btn.call {
+  min-width: 4.5rem;
+  min-height: 4.5rem;
+  font-size: 1.25rem;
+  color: var(--neu-heading);
+}
+
+.button--primary:hover,
+.btn:hover {
+  color: var(--neu-accent);
+}
+
+.button:active,
+.btn:active {
+  box-shadow: inset -5px -5px 15px var(--neu-light), inset 5px 5px 15px var(--neu-dark);
+}
+
+.sec-title {
+  font-size: 22px;
+  padding-top: 6px;
+  color: var(--neu-heading);
+}
+
+/* Interactive need tiles */
+.need {
+  text-decoration: none;
+  color: var(--neu-text);
+  transition: box-shadow 150ms ease;
+}
+
+.need:active {
+  box-shadow: inset -5px -5px 15px var(--neu-light), inset 5px 5px 15px var(--neu-dark);
+}
+
+.need strong {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--neu-heading);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Slider */
+.slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  direction: ltr;
+  background: var(--neu-base);
+  box-shadow: -10px -10px 30px var(--neu-light), 10px 10px 30px var(--neu-dark);
+}
+
+.track {
+  display: flex;
+  animation: slide 20s ease-in-out infinite;
+}
+
+.slide {
+  flex: 0 0 100%;
+  min-height: 164px;
+  padding: 28px 28px 34px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--neu-base);
+}
+
+.slide svg {
+  flex: none;
+  padding: 12px;
+  width: 68px;
+  height: 68px;
+  border-radius: 1rem;
+  color: var(--neu-heading);
+  background: var(--neu-blue);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+}
+
+.slide:nth-child(even) svg {
+  background: var(--neu-pink);
+}
+
+.slide h2 {
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--neu-heading);
+}
+
+.slide p {
+  font-size: 14px;
+  color: var(--neu-text);
+  margin-top: 4px;
+}
+
+.page[dir=rtl] .slide { direction: rtl; }
+
+.pause {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+  color: var(--neu-heading);
+  background: var(--neu-base);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+  transition: box-shadow 150ms ease;
+}
+
+.pause input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.slider:has(input:checked) .pause {
+  box-shadow: inset -3px -3px 8px var(--neu-light), inset 3px 3px 8px var(--neu-dark);
+}
+
+.slider:has(input:checked) .track,
+.slider:hover .track {
+  animation-play-state: paused;
+}
+
+.slider:has(input:focus-visible) {
+  outline: 3px solid var(--neu-accent);
+  outline-offset: 4px;
+}
+
+/* Progress track using reference accent gradient */
+.progress {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 14px;
+  height: 0.5rem;
+  border-radius: 9999px;
+  box-shadow: inset -2px -2px 5px var(--neu-light), inset 2px 2px 5px var(--neu-dark);
+  overflow: hidden;
+}
+
+.progress__fill {
+  height: 100%;
+  width: 20%;
+  border-radius: inherit;
+  background: linear-gradient(145deg, #7B68EE, #9370DB);
+  box-shadow: 0 0 10px rgba(123, 104, 238, 0.5);
+  animation: progressBar 20s linear infinite;
+}
+
+.slider:has(input:checked) .progress__fill,
+.slider:hover .progress__fill {
+  animation-play-state: paused;
+}
+
+@keyframes slide {
+  0%, 16% { transform: translateX(0); }
+  20%, 36% { transform: translateX(-100%); }
+  40%, 56% { transform: translateX(-200%); }
+  60%, 76% { transform: translateX(-300%); }
+  80%, 96% { transform: translateX(-400%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes progressBar {
+  0% { width: 20%; }
+  20% { width: 40%; }
+  40% { width: 60%; }
+  60% { width: 80%; }
+  80%, 100% { width: 100%; }
+}
+
+/* Brands */
+.brands {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(104px, 1fr));
+  gap: 14px;
+  margin: 4px 0;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  padding: 16px 8px;
+  border-radius: 1rem;
+  background: var(--neu-base);
+  color: var(--neu-heading);
+  box-shadow: -5px -5px 15px var(--neu-light), 5px 5px 15px var(--neu-dark);
+  font-size: 13.5px;
+}
+
+.brand svg {
+  width: 3rem;
+  height: 3rem;
+  padding: 10px;
+  border-radius: 1rem;
+  color: var(--neu-heading);
+  background: var(--neu-blue);
+  box-shadow: -4px -4px 10px var(--neu-light), 4px 4px 10px var(--neu-dark);
+}
+
+.brand:nth-child(even) svg {
+  background: var(--neu-pink);
+}
+
+/* Regulatory / Pharmacist trust grid */
+.trust-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.trust-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 1rem;
+  background: var(--neu-base);
+  box-shadow: inset -5px -5px 15px var(--neu-light), inset 5px 5px 15px var(--neu-dark);
+  font-size: 14px;
+  color: var(--neu-text);
+}
+
+.trust-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--neu-blue);
+  box-shadow: -2px -2px 5px var(--neu-light), 2px 2px 5px var(--neu-dark);
+  flex: none;
+}
+
+.trust-row:nth-child(even) .trust-dot {
+  background: var(--neu-pink);
+}
+
+/* Optional photo gallery slider */
+#gallery-section[hidden] { display: none; }
+
+.gallery-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 8px 4px 16px;
+  scrollbar-width: thin;
+}
+
+.gallery-card {
+  flex: 0 0 82%;
+  max-width: 420px;
+  scroll-snap-align: start;
+  padding: 12px;
+  border-radius: 1.5rem;
+  background: var(--neu-base);
+  box-shadow: -8px -8px 20px var(--neu-light), 8px 8px 20px var(--neu-dark);
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 1rem;
+  filter: saturate(0.85) contrast(0.96);
+}
+
+#visit { scroll-margin-top: 16px; }
+
+/* Sticky mobile bar */
+.bar {
+  position: sticky;
+  bottom: 0;
+  background: var(--neu-base);
+  padding: 14px 4px 16px;
+  border-radius: 1.5rem 1.5rem 0 0;
+  box-shadow: -6px -6px 20px var(--neu-light), 6px 6px 20px var(--neu-dark);
+  z-index: 20;
+}
+
+@media (min-width: 900px) {
+  .wrap {
+    max-width: 1120px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    padding: 0 28px 40px;
+  }
+  .header { padding: 22px 0 4px; }
+  .hero { grid-column: span 2; grid-row: span 2; padding: 2.75rem; }
+  .wide { grid-column: span 2; }
+  .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .gallery-card { flex: 0 0 31%; }
+  .bar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .progress__fill {
+    animation: none;
+  }
+  .slider {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .slide { scroll-snap-align: start; }
+  .pause,
+  .progress { display: none; }
+  .button,
+  .btn,
+  .need,
+  .pause,
+  select#lang {
+    transition: none;
+  }
+}
+
+/* ===== High-Contrast Hybrid Neumorphism Overrides ===== */
+.topbar,
+.tile,
+.slider,
+.brand,
+.gallery-card {
+  border: 1px solid rgba(63, 63, 70, 0.14);
+}
+
+select#lang,
+.pause {
+  border: 1.5px solid rgba(11, 60, 73, 0.30);
+}
+
+.need {
+  border: 1.5px solid rgba(11, 60, 73, 0.18);
+  transition: box-shadow 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+.need:hover {
+  border-color: #0b3c49;
+  transform: translateY(-2px);
+}
+.need strong {
+  color: #0b3c49;
+}
+
+/* Strong primary Call button for instant figure-ground hierarchy */
+.button--primary,
+.btn.call {
+  background: linear-gradient(145deg, #0f4c5c, #0b3c49);
+  color: #FFFFFF;
+  border: 1.5px solid #0b3c49;
+  box-shadow: -5px -5px 15px var(--neu-light), 5px 5px 18px rgba(11, 60, 73, 0.28);
+}
+.button--primary:hover,
+.btn.call:hover {
+  background: linear-gradient(145deg, #135c6e, #0f4c5c);
+  color: #FFFFFF;
+}
+.button--primary small,
+.btn.call small {
+  color: #f4b740;
+  font-weight: 600;
+}
+.button--primary:active,
+.btn.call:active {
+  box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.35), inset -2px -2px 6px rgba(255, 255, 255, 0.12);
+}
+
+/* Clear secondary Directions button with defined boundary */
+.btn.dirs {
+  background: var(--neu-base);
+  color: #0b3c49;
+  border: 1.5px solid rgba(11, 60, 73, 0.38);
+}
+.btn.dirs:hover {
+  border-color: #0b3c49;
+  color: #0b3c49;
+}
+
+/* Crisp anchor accent on Opening Hours card */
+.leaf {
+  border-left: 5px solid #13795b;
+}
+.leaf h2 {
+  color: #0b3c49;
+}
+.page[dir=rtl] .leaf {
+  border-left: 1px solid rgba(63, 63, 70, 0.14);
+  border-right: 5px solid #13795b;
+}
+
+/* High-contrast status indicator dots */
+.status-pill {
+  border: 1px solid rgba(11, 60, 73, 0.18);
+}
+.status-pill::before {
+  background: #059669;
+}
+.status-pill.is-closed::before {
+  background: #b45309;
+}
+.heritage-pill {
+  border: 1px solid rgba(63, 63, 70, 0.16);
+}
+.trust-row {
+  border: 1px solid rgba(63, 63, 70, 0.12);
+}
+.progress__fill {
+  background: linear-gradient(145deg, #0b3c49, #13795b);
+  box-shadow: 0 0 8px rgba(19, 121, 91, 0.35);
+}
+.bar {
+  border-top: 1px solid rgba(11, 60, 73, 0.16);
+}
+@media (prefers-reduced-motion: reduce) {
+  .need { transition: none; }
+}
+
+.pause-glyph::before { content: "❚❚"; }
+.slider:has(input:checked) .pause-glyph::before { content: "▶"; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="page" id="page">
+  <div class="wrap">
+    <header class="header full">
+      <div class="topbar">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg>
+        </div>
+        <strong class="brand-name"><span data-t="name">Thampy Medicals · Chalakkuzhi</span></strong>
+        <select aria-label="Language" id="lang">
+          <option value="ml">മലയാളം</option>
+          <option value="ta">தமிழ்</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="dv">ދިވެހި</option>
+        </select>
+      </div>
+    </header>
+
+    <main style="display:contents">
+    <div class="tile hero full">
+      <div class="hero-badges"><div class="status-pill" id="status-pill"><span data-t="status"></span></div><div class="heritage-pill"><span data-t="heritage">Est. 1993 · 33 years</span></div></div>
+      <h1><span data-t="h1">Call. We keep it ready.</span></h1>
+      <p style="font-size:17px"><span data-t="sub">Tell us your full list. No need to hunt shop by shop.</span></p>
+      <p class="hero-price"><span data-t="priced">Ask our price before you buy elsewhere</span></p>
+      <div class="pair">
+        <a class="btn call" href="tel:+919746104494" data-call><span data-t="callLabel">Call the shop</span><small><span class="num">[Phone number]</span></small></a>
+        <a class="btn dirs" href="https://www.google.com/maps/search/?api=1&amp;query=Thampy+Medicals+Chalakkuzhi+Thiruvananthapuram&amp;query_place_id=ChIJSWccwle5BTsR64_amfG_3B0" target="_blank" rel="noopener"><span data-t="dirs">Get directions</span></a>
+      </div>
+    </div>
+
+    <div class="tile mint">
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8zM9 8a3 3 0 0 1 6 0"/></svg>
+      </div>
+      <h2><span data-t="collect">Collect at the shop</span></h2>
+      <p><span data-t="readyd">We keep your order ready at the shop.</span></p>
+    </div>
+
+    <div class="tile sky">
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+      </div>
+      <h2><span data-t="home">Home delivery</span></h2>
+      <p><span data-t="deld">We send it by Porter within 5 km. Delivery charge extra.</span></p>
+    </div>
+
+    <div class="tile leaf wide">
+      <p><span data-t="open">Open all days</span></p>
+      <h2><span data-t="hours">8 AM to 10 PM</span></h2>
+    </div>
+
+    <h2 class="sec-title full"><span data-t="need">Shop by need</span></h2>
+
+    <a class="tile need sky" href="tel:+919746104494" data-call>
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14l10-10 6 6-10 10zM9 13h.01M12 10h.01M15 13h.01M12 16h.01"/></svg>
+      </div>
+      <h2><span data-t="n1">After hospital</span></h2>
+      <p><span data-t="n1d">Walkers, dressings and surgical items</span></p>
+      <strong><span data-t="ask">Call about this</span></strong>
+    </a>
+
+    <a class="tile need mint" href="tel:+919746104494" data-call>
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+      </div>
+      <h2><span data-t="n2">Sugar and BP</span></h2>
+      <p><span data-t="n2d">Glucometers, strips and checks</span></p>
+      <strong><span data-t="ask">Call about this</span></strong>
+    </a>
+
+    <a class="tile need" href="tel:+919746104494" data-call>
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a7 7 0 0 0 7-7c0-4-7-11-7-11S5 10 5 14a7 7 0 0 0 7 7z"/></svg>
+      </div>
+      <h2><span data-t="n3">Baby care</span></h2>
+      <p><span data-t="n3d">Johnson's baby skin care and diapers</span></p>
+      <strong><span data-t="ask">Call about this</span></strong>
+    </a>
+
+    <a class="tile need" href="tel:+919746104494" data-call>
+      <div class="icon-well" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v4H7zM6 7h12v14H6zM12 11v6M9 14h6"/></svg>
+      </div>
+      <h2><span data-t="n4">Skin care</span></h2>
+      <p><span data-t="n4d">Dermatology products</span></p>
+      <strong><span data-t="ask">Call about this</span></strong>
+    </a>
+
+    <div class="full" style="display:grid;gap:10px">
+      <h2 class="sec-title"><span data-t="prod">Featured at the counter</span></h2>
+      <div class="slider">
+        <div class="track">
+          <div class="slide"><svg aria-hidden="true" width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h.01M9 7v7h6l3 5M9 10h5M7 12a5 5 0 1 0 6 7"/></svg><div><h2><span data-t="p1">Surgical and operation equipment, walkers</span></h2><p><span data-t="pc">Call to check availability</span></p></div></div>
+          <div class="slide"><svg aria-hidden="true" width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM9 6h8M9 6v6h6V6M12 17h.01"/></svg><div><h2><span data-t="health">Health checks</span></h2><p><span data-t="p2">Accu-Chek and OneTouch sugar testing</span></p></div></div>
+          <div class="slide"><svg aria-hidden="true" width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4v3h-4zM8 9h8v11H8zM8 9l2-3h4l2 3M8 13h3M8 16h3"/></svg><div><h2><span data-t="baby">Baby care</span></h2><p><span data-t="babyd">Johnson's baby skin care and diapers</span></p></div></div>
+          <div class="slide"><svg aria-hidden="true" width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14l10-10a4 4 0 0 1 6 6L10 20a4 4 0 0 1-6-6zM9 9l6 6"/></svg><div><h2><span data-t="rx">Prescription medicines</span></h2><p><span data-t="rxd">Bring your doctor's prescription</span></p></div></div>
+          <div class="slide"><svg aria-hidden="true" width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M9 3h6v4H9zM7 7h10l-1 14H8zM10 13h4M12 11v4"/></svg><div><h2><span data-t="derm">Health care and skin care</span></h2><p><span data-t="dermd">Dermatology products</span></p></div></div>
+        </div>
+        <label class="pause"><input type="checkbox" aria-label="Pause or play featured slides"><span class="pause-glyph" aria-hidden="true"></span></label>
+        <div class="progress" aria-hidden="true"><div class="progress__fill"></div></div>
+      </div>
+    </div>
+
+    <div class="tile full">
+      <h2><span data-t="brands">Brands we stock</span></h2>
+      <div class="brands">
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M7 2h10a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zM7 5v8h10V5zM12 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg><strong>Accu-Chek</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M5 2h6v18l-3 2-3-2zM7 4v5h2V4zM18 9c2 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-2 1.5-4 3.5-7z"/></svg><strong>OneTouch</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M14.5 3a4.6 4.6 0 0 1 6.5 6.5L9.5 21A4.6 4.6 0 0 1 3 14.5zM8.5 11.5l4 4L19.5 8.5a2.8 2.8 0 0 0-4-4z"/></svg><strong>Pfizer</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M8 2h8v4h-1v8h3a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V6z"/></svg><strong>Cipla</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M4 3h16v18H4zM9 5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM15 5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM15 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 14.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM15 14.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg><strong>Sun Pharma</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M7 2h10v4H7zM8 7h8l2 3v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10zM11 11v2.5H8.5v2H11V18h2v-2.5h2.5v-2H13V11z"/></svg><strong>Dr. Reddy's</strong></div>
+        <div class="brand"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M7 2h8v2h-2v3h-2V4H7zM9 7h6v2H9zM8 10h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/></svg><strong>Johnson's Baby</strong></div>
+      </div>
+      <p><span data-t="strip">Strips fit only their own meter. Tell us your meter model when you call.</span></p>
+    </div>
+
+    <div id="visit" class="tile full">
+      <h2 style="font-size:22px"><span data-t="visit">Visit us</span></h2>
+      <p style="font-size:16px"><span data-t="addr">Chalakkuzhi, near Medical College, Thiruvananthapuram 695011</span></p>
+    </div>
+
+    <div class="tile mint full">
+      <h2><span data-t="pharm">Pharmacist at the counter</span></h2>
+      <div class="trust-grid">
+        <div class="trust-row"><span class="trust-dot" aria-hidden="true"></span><span data-t="lic">Registered under Kerala Drugs Control Department</span></div>
+        <div class="trust-row"><span class="trust-dot" aria-hidden="true"></span><span data-t="ph">Qualified pharmacist available at the counter</span></div>
+        <div class="trust-row"><span class="trust-dot" aria-hidden="true"></span><span data-t="rxnote">Prescription medicines need a valid prescription.</span></div>
+      </div>
+    </div>
+
+    <div id="gallery-section" class="full" hidden>
+      <h2 class="sec-title" style="margin-bottom:8px"><span data-t="gallery">Inside our shop</span></h2>
+      <div class="gallery-track" id="gallery-track"></div>
+    </div>
+
+    </main>
+
+    <div class="bar full pair">
+      <a class="btn call" href="tel:+919746104494" data-call><span data-t="callLabel">Call the shop</span><small><span class="num">[Phone number]</span></small></a>
+      <a class="btn dirs" href="https://www.google.com/maps/search/?api=1&amp;query=Thampy+Medicals+Chalakkuzhi+Thiruvananthapuram&amp;query_place_id=ChIJSWccwle5BTsR64_amfG_3B0" target="_blank" rel="noopener"><span data-t="dirs">Get directions</span></a>
+    </div>
+  </div>
+</div>
+
+<script>// ===== EDIT THESE LINES IF NEEDED =====
+const PHONE = '+919746104494';
+const FOUNDING_YEAR = 1993;      // Update if exact founding year differs
+const PHOTOS = [];               // e.g. ['shop-front.jpg', 'counter.jpg']
+// =======================================
+const T = {"en": {"name": "Thampy Medicals · Chalakkuzhi", "h1": "Call. We keep it ready.", "sub": "Tell us your full list. No need to hunt shop by shop.", "call": "Call the shop", "num": "97461 04494", "readyd": "We keep your order ready at the shop.", "deld": "We send it by Porter within 5 km. Delivery charge extra.", "open": "Open all days", "hours": "8 AM to 10 PM", "priced": "Ask our price before you buy elsewhere", "rx": "Prescription medicines", "rxd": "Bring your doctor's prescription", "baby": "Baby care", "babyd": "Johnson's baby skin care and diapers", "health": "Health checks", "pharm": "Pharmacist at the counter", "visit": "Visit us", "addr": "Chalakkuzhi, near Medical College, Thiruvananthapuram 695011", "dirs": "Get directions", "lic": "Registered under Kerala Drugs Control Department", "ph": "Qualified pharmacist available at the counter", "rxnote": "Prescription medicines need a valid prescription.", "on": "Open now", "off": "Closed now. Opens at 8 AM.", "collect": "Collect at the shop", "home": "Home delivery", "later": "Call after 8 AM", "prod": "Featured at the counter", "p1": "Surgical and operation equipment, walkers", "p2": "Accu-Chek and OneTouch sugar testing", "pc": "Call to check availability", "brands": "Brands we stock", "derm": "Health care and skin care", "dermd": "Dermatology products", "need": "Shop by need", "n1": "After hospital", "n1d": "Walkers, dressings and surgical items", "n2": "Sugar and BP", "n2d": "Glucometers, strips and checks", "n3": "Baby care", "n3d": "Johnson's baby skin care and diapers", "n4": "Skin care", "n4d": "Dermatology products", "ask": "Call about this", "strip": "Strips fit only their own meter. Tell us your meter model when you call.", "heritage": "Est. {year} · {yrs} years of service", "gallery": "Inside our shop"}, "ml": {"name": "തമ്പി മെഡിക്കൽസ് · ചാലക്കുഴി", "h1": "വിളിക്കൂ. ഞങ്ങൾ തയ്യാറാക്കി വെക്കാം.", "sub": "മുഴുവൻ ലിസ്റ്റും ഞങ്ങളോട് പറയൂ. കടതോറും അലയേണ്ട.", "call": "കടയിലേക്ക് വിളിക്കൂ", "num": "97461 04494", "readyd": "നിങ്ങളുടെ ഓർഡർ കടയിൽ തയ്യാറാക്കി വെക്കാം.", "deld": "5 കി.മീ. ചുറ്റളവിൽ പോർട്ടർ വഴി എത്തിക്കാം. ഡെലിവറി ചാർജ് വേറെ.", "open": "എല്ലാ ദിവസവും", "hours": "രാവിലെ 8 മുതൽ രാത്രി 10 വരെ", "priced": "മറ്റെവിടെനിന്നും വാങ്ങും മുമ്പ് ഞങ്ങളുടെ വില ചോദിക്കൂ", "rx": "കുറിപ്പടി മരുന്നുകൾ", "rxd": "ഡോക്ടറുടെ കുറിപ്പടി കൊണ്ടുവരിക", "baby": "ബേബി കെയർ", "babyd": "Johnson's ബേബി സ്കിൻ കെയർ, ഡയപ്പർ", "health": "ആരോഗ്യ പരിശോധന", "pharm": "കൗണ്ടറിൽ ഫാർമസിസ്റ്റ്", "visit": "കടയിലേക്ക് വരൂ", "addr": "ചാലക്കുഴി, മെഡിക്കൽ കോളേജിന് സമീപം, തിരുവനന്തപുരം 695011", "dirs": "വഴി കാണുക", "lic": "കേരള ഡ്രഗ്സ് കൺട്രോൾ വകുപ്പിന് കീഴിൽ രജിസ്റ്റർ ചെയ്തത്", "ph": "കൗണ്ടറിൽ യോഗ്യതയുള്ള ഫാർമസിസ്റ്റ്", "rxnote": "കുറിപ്പടി മരുന്നുകൾക്ക് സാധുവായ കുറിപ്പടി വേണം.", "on": "ഇപ്പോൾ തുറന്നിരിക്കുന്നു", "off": "ഇപ്പോൾ അടച്ചിരിക്കുന്നു. രാവിലെ 8-ന് തുറക്കും.", "collect": "കടയിൽ വന്ന് വാങ്ങാം", "home": "വീട്ടിൽ എത്തിക്കാം", "later": "രാവിലെ 8-ന് ശേഷം വിളിക്കൂ", "prod": "കൗണ്ടറിലെ പ്രധാന ഇനങ്ങൾ", "p1": "സർജിക്കൽ, ഓപ്പറേഷൻ ഉപകരണങ്ങൾ, വാക്കറുകൾ", "p2": "Accu-Chek, OneTouch ഷുഗർ പരിശോധന", "pc": "ലഭ്യത അറിയാൻ വിളിക്കൂ", "brands": "ഞങ്ങളുടെ ബ്രാൻഡുകൾ", "derm": "ആരോഗ്യ, ചർമ്മ സംരക്ഷണം", "dermd": "ഡെർമറ്റോളജി ഉൽപ്പന്നങ്ങൾ", "need": "ആവശ്യം അനുസരിച്ച്", "n1": "ആശുപത്രിക്ക് ശേഷം", "n1d": "വാക്കർ, ഡ്രസ്സിംഗ്, സർജിക്കൽ സാധനങ്ങൾ", "n2": "ഷുഗറും ബി.പി.യും", "n2d": "ഗ്ലൂക്കോമീറ്റർ, സ്ട്രിപ്പ്, പരിശോധന", "n3": "ബേബി കെയർ", "n3d": "Johnson's ബേബി സ്കിൻ കെയർ, ഡയപ്പർ", "n4": "ചർമ്മ സംരക്ഷണം", "n4d": "ഡെർമറ്റോളജി ഉൽപ്പന്നങ്ങൾ", "ask": "ഇതിനായി വിളിക്കൂ", "strip": "ഓരോ മീറ്ററിനും അതിന്റേതായ സ്ട്രിപ്പ് വേണം. വിളിക്കുമ്പോൾ മീറ്റർ മോഡൽ പറയൂ.", "heritage": "{year} മുതൽ · {yrs} വർഷത്തെ സേവനം", "gallery": "കടയുടെ ഉൾവശം"}, "hi": {"name": "थम्पी मेडिकल्स · चालक्कुझी", "h1": "कॉल करें। हम तैयार रखेंगे।", "sub": "पूरी सूची हमें बताएँ। दुकान-दुकान भटकने की ज़रूरत नहीं।", "call": "दुकान पर कॉल करें", "num": "97461 04494", "readyd": "आपका ऑर्डर दुकान पर तैयार रखेंगे।", "deld": "5 किमी के अंदर पोर्टर से भेजेंगे। डिलीवरी शुल्क अलग।", "open": "हर दिन खुला", "hours": "सुबह 8 से रात 10 बजे", "priced": "कहीं और से लेने से पहले हमारा दाम पूछें", "rx": "पर्चे की दवाइयाँ", "rxd": "डॉक्टर का पर्चा साथ लाएँ", "baby": "शिशु देखभाल", "babyd": "Johnson's बेबी स्किन केयर और डायपर", "health": "स्वास्थ्य जाँच", "pharm": "काउंटर पर फार्मासिस्ट", "visit": "हमारे यहाँ आएँ", "addr": "चालक्कुझी, मेडिकल कॉलेज के पास, तिरुवनंतपुरम 695011", "dirs": "रास्ता देखें", "lic": "केरल ड्रग्स कंट्रोल विभाग में पंजीकृत", "ph": "काउंटर पर योग्य फार्मासिस्ट उपलब्ध", "rxnote": "पर्चे की दवाइयों के लिए वैध पर्चा ज़रूरी है।", "on": "अभी खुला है", "off": "अभी बंद है। सुबह 8 बजे खुलेगा।", "collect": "दुकान से ले जाएँ", "home": "घर पर डिलीवरी", "later": "सुबह 8 बजे के बाद कॉल करें", "prod": "काउंटर पर खास", "p1": "सर्जिकल और ऑपरेशन उपकरण, वॉकर", "p2": "Accu-Chek और OneTouch शुगर जाँच", "pc": "उपलब्धता जानने के लिए कॉल करें", "brands": "हमारे ब्रांड", "derm": "स्वास्थ्य और त्वचा देखभाल", "dermd": "डर्मेटोलॉजी उत्पाद", "need": "ज़रूरत के अनुसार", "n1": "अस्पताल के बाद", "n1d": "वॉकर, पट्टी और सर्जिकल सामान", "n2": "शुगर और बीपी", "n2d": "ग्लूकोमीटर, स्ट्रिप और जाँच", "n3": "शिशु देखभाल", "n3d": "Johnson's बेबी स्किन केयर और डायपर", "n4": "त्वचा देखभाल", "n4d": "डर्मेटोलॉजी उत्पाद", "ask": "इसके लिए कॉल करें", "strip": "हर मीटर में उसी की स्ट्रिप लगती है। कॉल करते समय मीटर का मॉडल बताएँ।", "heritage": "{year} से · {yrs} वर्षों की सेवा", "gallery": "हमारी दुकान के अंदर"}, "dv": {"name": "ތަމްޕީ މެޑިކަލްސް · ޗާލަކުޒީ", "h1": "ގުޅުއްވާ. އަހަރެމެން ތައްޔާރުކޮށްލާނަން.", "sub": "ބޭނުންވާ ހުރިހާ ބޭހެއްގެ ލިސްޓު ކިޔާދެއްވާ.", "call": "ފިހާރައަށް ގުޅުއްވާ", "num": "97461 04494", "readyd": "އޯޑަރު ފިހާރައިގައި ތައްޔާރުކޮށް ބަހައްޓާނަން.", "deld": "5 ކިލޯމީޓަރު ތެރޭގައި ޕޯޓަރ މެދުވެރިކޮށް ފޮނުވާނަން. ޑެލިވަރީ ފީ ވަކިން.", "open": "ކޮންމެ ދުވަހަކު ހުޅުވާ", "hours": "ހެނދުނު 8 އިން ރޭގަނޑު 10 އަށް", "priced": "އެހެން ތަނަކުން ގަތުމުގެ ކުރިން އަހަރެމެންގެ އަގު އައްސަވާ", "rx": "ޑޮކްޓަރު ލިޔެދޭ ބޭސް", "rxd": "ޑޮކްޓަރުގެ ސިޓީ ގެންނަވާ", "baby": "ތުއްތު ކުދިންގެ ތަކެތި", "babyd": "Johnson's ތުއްތު ކުދިންގެ ހަމުގެ ފަރުވާ އަދި ޑައިޕަރު", "health": "ސިއްހީ ޗެކްއަޕް", "pharm": "ކައުންޓަރުގައި ފާމަސިސްޓު", "visit": "ވަޑައިގަންނަވާ", "addr": "ޗާލަކުޒީ، މެޑިކަލް ކޮލެޖު ކައިރި، ތިރުވަނަންތަޕުރަމް 695011", "dirs": "މަގު ބައްލަވާ", "lic": "ކެރެލާ ޑްރަގްސް ކޮންޓްރޯލް ޑިޕާޓްމަންޓުގައި ރަޖިސްޓްރީކޮށްފައި", "ph": "ކައުންޓަރުގައި ފާމަސިސްޓު ހުރޭ", "rxnote": "ޑޮކްޓަރު ލިޔެދޭ ބޭސް ގަތުމަށް ސިޓީ ބޭނުންވޭ.", "on": "މިހާރު ހުޅުވިފައި", "off": "މިހާރު ބަންދު. ހެނދުނު 8 ގައި ހުޅުވާނެ.", "collect": "ފިހާރައިން ނަންގަވާ", "home": "ގެއަށް ފޮނުވުން", "later": "ހެނދުނު 8 ގެ ފަހުން ގުޅުއްވާ", "prod": "ކައުންޓަރުގެ ހާއްސަ ތަކެތި", "p1": "ސާޖިކަލް އަދި އޮޕަރޭޝަން އާލާތް، ވޯކަރު", "p2": "Accu-Chek އަދި OneTouch ހަކުރު ޓެސްޓް", "pc": "ލިބެން ހުރިތޯ ބެލުމަށް ގުޅުއްވާ", "brands": "އަހަރެމެންގެ ބްރޭންޑްތައް", "derm": "ސިއްހަތާއި ހަމުގެ ފަރުވާ", "dermd": "ޑާމަޓޮލޮޖީ ތަކެތި", "need": "ބޭނުންވާ ގޮތަށް", "n1": "ހޮސްޕިޓަލަށް ފަހު", "n1d": "ވޯކަރު، ޑްރެސިންގ އަދި ސާޖިކަލް ތަކެތި", "n2": "ހަކުރާއި ބްލަޑް ޕްރެޝަރު", "n2d": "ގްލޫކޯމީޓަރު، ސްޓްރިޕް އަދި ޗެކް", "n3": "ތުއްތު ކުދިންގެ ފަރުވާ", "n3d": "Johnson's ތުއްތު ކުދިންގެ ހަމުގެ ފަރުވާ އަދި ޑައިޕަރު", "n4": "ހަމުގެ ފަރުވާ", "n4d": "ޑާމަޓޮލޮޖީ ތަކެތި", "ask": "މިކަމަށް ގުޅުއްވާ", "strip": "ކޮންމެ މީޓަރަކަށް ވެސް އެކަށޭނަ ސްޓްރިޕް ބޭނުންވޭ. ގުޅާއިރު މީޓަރުގެ މޮޑެލް ކިޔާދެއްވާ.", "heritage": "{year} އިން ފެށިގެން · {yrs} އަހަރުގެ ޚިދުމަތް", "gallery": "ފިހާރައިގެ އެތެރެ"}, "ta": {"name": "தம்பி மெடிக்கல்ஸ் · சாலக்குழி", "h1": "அழையுங்கள். தயாராக வைக்கிறோம்.", "sub": "உங்கள் முழுப் பட்டியலைச் சொல்லுங்கள். கடை கடையாக அலைய வேண்டாம்.", "call": "கடையை அழைக்கவும்", "num": "97461 04494", "readyd": "உங்கள் ஆர்டரைக் கடையில் தயாராக வைக்கிறோம்.", "deld": "5 கி.மீ.க்குள் போர்ட்டர் மூலம் அனுப்புகிறோம். டெலிவரி கட்டணம் தனி.", "open": "எல்லா நாட்களும் திறந்திருக்கும்", "hours": "காலை 8 முதல் இரவு 10 வரை", "priced": "வேறு இடத்தில் வாங்கும் முன் எங்கள் விலையைக் கேளுங்கள்", "rx": "மருந்துச் சீட்டு மருந்துகள்", "rxd": "மருத்துவரின் சீட்டைக் கொண்டு வாருங்கள்", "baby": "குழந்தை பராமரிப்பு", "babyd": "Johnson's குழந்தை சருமப் பராமரிப்பு, டயப்பர்", "health": "உடல்நலப் பரிசோதனை", "pharm": "கவுண்டரில் மருந்தாளுநர்", "visit": "எங்களிடம் வாருங்கள்", "addr": "சாலக்குழி, மருத்துவக் கல்லூரி அருகில், திருவனந்தபுரம் 695011", "dirs": "வழி காட்டு", "lic": "கேரள மருந்து கட்டுப்பாட்டுத் துறையில் பதிவு செய்யப்பட்டது", "ph": "கவுண்டரில் தகுதிவாய்ந்த மருந்தாளுநர்", "rxnote": "மருந்துச் சீட்டு மருந்துகளுக்குச் செல்லுபடியான சீட்டு தேவை.", "on": "இப்போது திறந்துள்ளது", "off": "இப்போது மூடியுள்ளது. காலை 8 மணிக்குத் திறக்கும்.", "collect": "கடையில் வாங்கலாம்", "home": "வீட்டுக்கு டெலிவரி", "later": "காலை 8 மணிக்குப் பிறகு அழைக்கவும்", "prod": "கவுண்டரில் சிறப்புப் பொருட்கள்", "p1": "அறுவை சிகிச்சைக் கருவிகள், வாக்கர்கள்", "p2": "Accu-Chek, OneTouch சர்க்கரைப் பரிசோதனை", "pc": "இருப்பு அறிய அழையுங்கள்", "brands": "எங்களிடம் உள்ள பிராண்டுகள்", "derm": "உடல்நலம் மற்றும் சருமப் பராமரிப்பு", "dermd": "தோல் மருத்துவப் பொருட்கள்", "need": "தேவைக்கு ஏற்ப", "n1": "மருத்துவமனைக்குப் பிறகு", "n1d": "வாக்கர், டிரஸ்ஸிங், அறுவை சிகிச்சைப் பொருட்கள்", "n2": "சர்க்கரை மற்றும் பி.பி.", "n2d": "குளுக்கோமீட்டர், ஸ்ட்ரிப், பரிசோதனை", "n3": "குழந்தை பராமரிப்பு", "n3d": "Johnson's குழந்தை சருமப் பராமரிப்பு, டயப்பர்", "n4": "சருமப் பராமரிப்பு", "n4d": "தோல் மருத்துவப் பொருட்கள்", "ask": "இதற்காக அழையுங்கள்", "strip": "ஒவ்வொரு மீட்டருக்கும் அதற்கான ஸ்ட்ரிப் தேவை. அழைக்கும்போது மீட்டர் மாடலைச் சொல்லுங்கள்.", "heritage": "{year} முதல் · {yrs} ஆண்டுகால சேவை", "gallery": "கடையின் உட்புறம்"}};
+let lang = 'en';
+try { lang = localStorage.getItem('thampy-lang') || localStorage.getItem('lang') || 'en'; } catch (e) {}
+if (!T[lang]) lang = 'en';
+const statusPill = document.getElementById('status-pill');
+
+function render() {
+  const t = T[lang];
+  const now = new Date(Date.now() + 19800000);
+  const hour = now.getUTCHours();
+  const open = hour >= 8 && hour < 22;
+  const yrs = Math.max(1, now.getUTCFullYear() - FOUNDING_YEAR);
+  statusPill.classList.toggle('is-closed', !open);
+  const extra = {
+    callLabel: open ? t.call : t.later,
+    status: open ? t.on : t.off,
+    heritage: t.heritage.replace('{year}', FOUNDING_YEAR).replace('{yrs}', yrs)
+  };
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = extra[e.dataset.t] ?? t[e.dataset.t]);
+  document.querySelectorAll('.num').forEach(e => e.textContent = t.num ? ('+91 ' + t.num) : PHONE);
+  document.getElementById('lang').value = lang;
+  document.documentElement.lang = lang;
+  document.getElementById('page').dir = lang === 'dv' ? 'rtl' : 'ltr';
+}
+
+document.getElementById('lang').onchange = e => {
+  lang = e.target.value;
+  try { localStorage.setItem('thampy-lang', lang); } catch (x) {}
+  render();
+};
+
+if (PHONE) {
+  document.querySelectorAll('[data-call]').forEach(a => a.href = 'tel:' + PHONE);
+}
+
+if (PHOTOS.length) {
+  const section = document.getElementById('gallery-section');
+  const track = document.getElementById('gallery-track');
+  PHOTOS.forEach((src, i) => {
+    const card = document.createElement('div');
+    card.className = 'gallery-card';
+    const img = new Image();
+    img.src = src;
+    img.alt = 'Thampy Medicals photo ' + (i + 1);
+    img.loading = 'lazy';
+    card.append(img);
+    track.append(card);
+  });
+  section.hidden = false;
+}
+
+render();
+setInterval(render, 60000);</script>
+</body>
+</html>
